@@ -1,0 +1,72 @@
+p{
+    text-align: center;
+    background-color: yellow;
+    color: black;
+    font-size: 20px;
+}
+.text{
+    width: 250px;
+    height: 250px;
+    background-color: red;
+    color: blue;
+    text-align: center;
+    font-size: 30px;
+}
+.b{
+    justify-content: center;
+    display: flex;
+    gap: 20px;
+}
+.t{
+    justify-content: end;
+    display: flex;
+    gap: 20px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
